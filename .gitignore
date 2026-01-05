@@ -1,0 +1,46 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.venv
+env/
+build/
+dist/
+*.egg-info/
+
+# --- MLflow & Data ---
+# We ignore the local tracking data and database
+mlruns/
+mlflow.db
+*.db
+outputs/
+data/*.csv
+!data/sample_data.csv
+
+# --- Astro (Airflow) ---
+.astro/
+.astronomer/
+postgres-volume/
+logs/
+unittests.db
+# Ignore the airflow settings unless you want to share them
+airflow_settings.yaml
+
+# --- Streamlit ---
+.streamlit/config.toml
+static/
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Large Files ---
+*.models
+*.pkl
+*.joblib
+*.zip
+*.gz
